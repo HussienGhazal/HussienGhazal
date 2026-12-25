@@ -3,7 +3,7 @@
 Software developer based in Hama, Syria (open to Remote work). Since 2023, I have been building complete mobile and web applications — from backend APIs and databases to user interfaces and Docker/Nginx deployment under **Aalij.dev**.
 
 - **Portfolio:** [Aalij.dev](https://aalij.dev)
-- **LinkedIn:** [hussien-ghazal-548813286](https://www.linkedin.com/in/hussien-ghazal-548813286/)
+- **LinkedIn:** [hussien-ghazal](https://www.linkedin.com/in/hussien-ghazal/)
 - **Email:** hussien.ghazal98@gmail.com
 
 ### Focus Areas
