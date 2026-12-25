@@ -14,6 +14,8 @@ Software developer based in Hama, Syria (open to Remote work). Since 2023, I hav
 
 ### Public Work
 
+- **[laravel-print-fallback](https://github.com/HussienGhazal/laravel-print-fallback)** — Layered PHP/Laravel PDF print routing: LAN RAW TCP 9100 (`@PJL`), CUPS `lp`, simulation mode, and browser iframe/Blob fallback with PHPUnit, Node tests, and GitHub Actions CI.
+- **[offline-first-sync-kit](https://github.com/HussienGhazal/offline-first-sync-kit)** — Offline-first mobile sync reference: Go 1.22 idempotent API, Pure Dart sync engine, Flutter BLoC/Cubit wiring, Docker, and GitHub Actions CI.
 - **[aalij.dev](https://github.com/HussienGhazal/aalij.dev)** — Personal portfolio website (React 18, Vite 6, Tailwind CSS, Docker, Nginx).
 
 *Most client projects are kept private under confidentiality agreements; sanitized open-source patterns and tools are published here as they are prepared.*
